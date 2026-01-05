@@ -1,0 +1,32 @@
+.header{
+    width: 100%;
+    display: flex;
+    padding: 6px;
+    box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.521);
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+}
+
+.textonav{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.textonav img{
+    height: 35px;
+}
+
+.container_Palavras a{
+    text-decoration: none;
+}
+
+.container_Palavras a h2{
+    color: black;
+}
