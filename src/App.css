@@ -205,7 +205,6 @@ body {
     grid-template-areas:
       "header header header"
       "menu content content"
-      "foto foto foto"
       "footer footer footer";
     grid-template-columns: 1fr 2fr;
     padding: 10px;
@@ -214,6 +213,12 @@ body {
   .container div.header h1 {
     font-size: 1.5rem;
   }
+
+  .container div.foto {
+    grid-area: foto;
+    text-align: center;
+    display: none;
+    }
 }
 
 @media (max-width: 768px) {
@@ -222,8 +227,13 @@ body {
       "header"
       "menu"
       "content"
-      "foto"
       "footer";
     grid-template-columns: 1fr;
   }
+
+  .container div.foto {
+    grid-area: foto;
+    text-align: center;
+    display: none;
+    }
 }
